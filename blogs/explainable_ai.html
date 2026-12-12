@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Explainable AI: Why AI Must Show Its Reasons</title>
+</head>
+<body>
+  <h1>Explainable AI: Why AI Must Show Its Reasons</h1>
+  <p>Artificial Intelligence is now used in hospitals, farms, banks, and phones. But one question follows every AI system: why did it give this answer? Explainable AI, or XAI, is the field that makes AI systems show their reasons, so people can trust, check, and correct them.</p>
+
+  <h2>The Black Box Problem</h2>
+  <p>Many AI models work like a black box: a photo goes in, an answer comes out, but nobody knows what happened inside. If a model says a crop is diseased or an animal is sick, the farmer deserves to know which part of the photo made the model think so.</p>
+
+  <h2>How Grad-CAM Explains an Answer</h2>
+  <p>Grad-CAM is a popular XAI method for image models. It produces a heatmap over the photo, showing the regions that influenced the answer most. In our livestock system, the heatmap highlights the nodules on the animal's body for Lumpy Skin Disease, and the mouth area for Foot-and-Mouth Disease. The user sees the evidence with their own eyes.</p>
+
+  <h2>Benefits of Explainable AI</h2>
+  <ul>
+    <li><strong>Trust:</strong> People accept answers they can verify.</li>
+    <li><strong>Error detection:</strong> If the heatmap points at the background, we know the model is confused.</li>
+    <li><strong>Better decisions:</strong> Doctors, farmers, and engineers can combine AI evidence with their own experience.</li>
+    <li><strong>Accountability:</strong> When something goes wrong, the reason can be studied and fixed.</li>
+  </ul>
+
+  <h2>Limits of Explanations</h2>
+  <p>A heatmap shows where the model looked, not always why in a human sense. Explanations can also look convincing even when the answer is wrong. That is why XAI must be combined with honest accuracy testing on data the model has never seen.</p>
+
+  <h2>Conclusion</h2>
+  <p>Explainable AI turns a black box into a helpful partner. As AI enters sensitive areas like health and farming, showing reasons is not a luxury; it is a responsibility.</p>
+</body>
+</html>
