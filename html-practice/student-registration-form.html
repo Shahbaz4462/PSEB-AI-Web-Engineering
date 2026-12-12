@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration Form</title>
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #dfe9f5;
+      margin: 0;
+      padding: 30px 10px;
+    }
+    h1 {
+      text-align: center;
+      color: #3f51b5;
+      text-decoration: underline;
+      font-size: 28px;
+      margin-bottom: 20px;
+    }
+    .form-box {
+      background-color: #5c6bc0;
+      color: #ffffff;
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 30px 40px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    td {
+      padding: 8px 6px;
+      vertical-align: top;
+      font-size: 14px;
+    }
+    td.label {
+      width: 190px;
+      font-weight: bold;
+      letter-spacing: 0.5px;
+    }
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    select,
+    textarea {
+      padding: 5px;
+      border: 1px solid #9fa8da;
+      font-size: 14px;
+    }
+    input.wide { width: 230px; }
+    textarea { width: 380px; height: 70px; }
+    .note { font-size: 13px; }
+    .qualification-table {
+      border-collapse: collapse;
+      margin-top: 4px;
+    }
+    .qualification-table th,
+    .qualification-table td {
+      padding: 4px 8px;
+      text-align: left;
+      font-size: 13px;
+    }
+    .qualification-table input {
+      width: 170px;
+      padding: 5px;
+      border: 1px solid #9fa8da;
+    }
+    .buttons {
+      text-align: center;
+      padding-top: 18px;
+    }
+    .buttons input {
+      padding: 5px 18px;
+      margin: 0 4px;
+      font-size: 14px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- PSEB AI Web Engineering - HTML Practice -->
+  <!-- Student Registration Form - Muhammad Shahbaz - IUB (SE 4M) -->
+
+  <h1>STUDENT REGISTRATION FORM</h1>
+
+  <div class="form-box">
+    <form action="#" method="post">
+      <table>
+        <tr>
+          <td class="label"><label for="first-name">FIRST NAME</label></td>
+          <td>
+            <input class="wide" type="text" id="first-name" name="first_name" maxlength="30" pattern="[A-Za-z ]+" required>
+            <span class="note">(max 30 characters a-z and A-Z)</span>
+          </td>
+        </tr>
+        <tr>
+          <td class="label"><label for="last-name">LAST NAME</label></td>
+          <td>
+            <input class="wide" type="text" id="last-name" name="last_name" maxlength="30" pattern="[A-Za-z ]+" required>
+            <span class="note">(max 30 characters a-z and A-Z)</span>
+          </td>
+        </tr>
+        <tr>
+          <td class="label">DATE OF BIRTH</td>
+          <td>
+            <select name="dob_day" required>
+              <option value="">Day:</option>
+              <option>1</option><option>2</option><option>3</option><option>4</option>
+              <option>5</option><option>6</option><option>7</option><option>8</option>
+              <option>9</option><option>10</option><option>11</option><option>12</option>
+              <option>13</option><option>14</option><option>15</option><option>16</option>
+              <option>17</option><option>18</option><option>19</option><option>20</option>
+              <option>21</option><option>22</option><option>23</option><option>24</option>
+              <option>25</option><option>26</option><option>27</option><option>28</option>
+              <option>29</option><option>30</option><option>31</option>
+            </select>
+            <select name="dob_month" required>
+              <option value="">Month:</option>
+              <option>January</option><option>February</option><option>March</option>
+              <option>April</option><option>May</option><option>June</option>
+              <option>July</option><option>August</option><option>September</option>
+              <option>October</option><option>November</option><option>December</option>
+            </select>
+            <select name="dob_year" required>
+              <option value="">Year:</option>
+              <option>2000</option><option>2001</option><option>2002</option>
+              <option>2003</option><option>2004</option><option>2005</option>
+              <option>2006</option><option>2007</option><option>2008</option>
+              <option>2009</option><option>2010</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td class="label"><label for="email">EMAIL ID</label></td>
+          <td><input class="wide" type="email" id="email" name="email" required></td>
+        </tr>
+        <tr>
+          <td class="label"><label for="mobile">MOBILE NUMBER</label></td>
+          <td>
+            <input class="wide" type="tel" id="mobile" name="mobile" maxlength="10" pattern="[0-9]{10}" required>
+            <span class="note">(10 digit number)</span>
+          </td>
+        </tr>
+        <tr>
+          <td class="label">GENDER</td>
+          <td>
+            <label>Male <input type="radio" name="gender" value="male" required></label>
+            <label>Female <input type="radio" name="gender" value="female"></label>
+          </td>
+        </tr>
+        <tr>
+          <td class="label"><label for="address">ADDRESS</label></td>
+          <td><textarea id="address" name="address" required></textarea></td>
+        </tr>
+        <tr>
+          <td class="label"><label for="city">CITY</label></td>
+          <td>
+            <input class="wide" type="text" id="city" name="city" maxlength="30" pattern="[A-Za-z ]+" required>
+            <span class="note">(max 30 characters a-z and A-Z)</span>
+          </td>
+        </tr>
+        <tr>
+          <td class="label"><label for="pin">PIN CODE</label></td>
+          <td>
+            <input class="wide" type="text" id="pin" name="pin_code" maxlength="6" pattern="[0-9]{6}" required>
+            <span class="note">(6 digit number)</span>
+          </td>
+        </tr>
+        <tr>
+          <td class="label"><label for="state">STATE</label></td>
+          <td>
+            <input class="wide" type="text" id="state" name="state" maxlength="30" pattern="[A-Za-z ]+" required>
+            <span class="note">(max 30 characters a-z and A-Z)</span>
+          </td>
+        </tr>
+        <tr>
+          <td class="label"><label for="country">COUNTRY</label></td>
+          <td><input class="wide" type="text" id="country" name="country" value="India" required></td>
+        </tr>
+        <tr>
+          <td class="label">HOBBIES</td>
+          <td>
+            <label>Drawing <input type="checkbox" name="hobbies" value="drawing"></label>
+            <label>Singing <input type="checkbox" name="hobbies" value="singing"></label>
+            <label>Dancing <input type="checkbox" name="hobbies" value="dancing"></label>
+            <label>Sketching <input type="checkbox" name="hobbies" value="sketching"></label>
+            <br>
+            <label>Others <input type="checkbox" name="hobbies" value="others"></label>
+            <input type="text" name="hobby_others">
+          </td>
+        </tr>
+        <tr>
+          <td class="label">QUALIFICATION</td>
+          <td>
+            <table class="qualification-table">
+              <tr>
+                <th>Sl.No.</th>
+                <th>Examination</th>
+                <th>Board</th>
+                <th>Percentage</th>
+                <th>Year of Passing</th>
+              </tr>
+              <tr>
+                <td>1</td>
+                <td>Class X</td>
+                <td><input type="text" name="board_x" maxlength="10"></td>
+                <td><input type="number" name="percentage_x" step="0.01" min="0" max="100"></td>
+                <td><input type="number" name="year_x" min="1990" max="2030"></td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td>Class XII</td>
+                <td><input type="text" name="board_xii" maxlength="10"></td>
+                <td><input type="number" name="percentage_xii" step="0.01" min="0" max="100"></td>
+                <td><input type="number" name="year_xii" min="1990" max="2030"></td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td>Graduation</td>
+                <td><input type="text" name="board_graduation" maxlength="10"></td>
+                <td><input type="number" name="percentage_graduation" step="0.01" min="0" max="100"></td>
+                <td><input type="number" name="year_graduation" min="1990" max="2030"></td>
+              </tr>
+              <tr>
+                <td>4</td>
+                <td>Masters</td>
+                <td><input type="text" name="board_masters" maxlength="10"></td>
+                <td><input type="number" name="percentage_masters" step="0.01" min="0" max="100"></td>
+                <td><input type="number" name="year_masters" min="1990" max="2030"></td>
+              </tr>
+              <tr>
+                <td></td>
+                <td></td>
+                <td class="note">(10 char max)</td>
+                <td class="note">(upto 2 decimal)</td>
+                <td></td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td class="label">COURSES<br>APPLIED FOR</td>
+          <td>
+            <label>BCA <input type="radio" name="course" value="bca" required></label>
+            <label>B.Com <input type="radio" name="course" value="bcom"></label>
+            <label>B.Sc <input type="radio" name="course" value="bsc"></label>
+            <label>B.A <input type="radio" name="course" value="ba"></label>
+          </td>
+        </tr>
+      </table>
+
+      <div class="buttons">
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+      </div>
+    </form>
+  </div>
+
+</body>
+</html>
