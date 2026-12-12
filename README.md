@@ -93,6 +93,48 @@ Local/global scope, `global`, `nonlocal` and closures:
 |---|---|
 | `student_report_card/report_card.py` | Project — student report card (5 subjects, total, percentage, grade, pass/fail) |
 
+## OOP tasks (`oops/` folder)
+
+Object-oriented programming practice (class, object, inheritance, polymorphism):
+
+| File | Task |
+|---|---|
+| `oops/q01_class_and_object.py` | Student class and objects |
+| `oops/q02_constructor.py` | Book class with `__init__` constructor |
+| `oops/q03_methods.py` | Calculator class with methods |
+| `oops/q04_encapsulation.py` | BankAccount with private balance |
+| `oops/q05_inheritance.py` | Person to Student inheritance |
+| `oops/q06_polymorphism.py` | Animal, Dog and Cat `speak()` overriding |
+| `oops/q07_class_variable.py` | Employee class variable and object counter |
+| `oops/q08_static_and_class_methods.py` | Static method and class method |
+| `oops/q09_dunder_methods.py` | Point class with `__str__`, `__add__`, `__eq__` |
+| `oops/q10_mini_project_library.py` | Mini project — library management system |
+
+## Strings assignment (`strings/` folder)
+
+| File | Task |
+|---|---|
+| `strings/strings_assignment.py` | 15 string tasks (length, reverse, vowels, palindrome, split/join, initials and more) |
+
+## Lists assignment (`lists/` folder)
+
+| File | Task |
+|---|---|
+| `lists/lists_assignment.py` | 15 list tasks (append, insert, sort, slice, comprehension, merge, duplicates and more) |
+
+## Modules (`modules/` folder)
+
+| File | Task |
+|---|---|
+| `modules/calculator_module.py` | Calculator module (add, subtract, multiply, divide) |
+| `modules/main.py` | Main file importing and using the calculator module |
+
+## HTML practice
+
+| File | Task |
+|---|---|
+| `html-practice/quotations.html` | HTML quotations (blockquote, q, abbr, address, cite, bdo) |
+
 ## How to run
 
 ```bash
