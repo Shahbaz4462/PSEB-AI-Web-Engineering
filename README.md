@@ -134,6 +134,18 @@ Object-oriented programming practice (class, object, inheritance, polymorphism):
 | File | Task |
 |---|---|
 | `html-practice/quotations.html` | HTML quotations (blockquote, q, abbr, address, cite, bdo) |
+| `html-practice/login.html` | Login page with form, validation and CSS styling |
+
+## Blogs (`blogs/` folder)
+
+| File | Topic |
+|---|---|
+| `blogs/ai_in_agriculture.html` | Artificial Intelligence in Agriculture |
+| `blogs/ai_in_livestock_health.html` | AI in Livestock Health |
+| `blogs/explainable_ai.html` | Explainable AI |
+| `blogs/machine_learning_for_students.html` | Machine Learning for Students |
+
+Full blog with more articles: [mshahbaz.me/blog](https://mshahbaz.me/blog)
 
 ## How to run
 
