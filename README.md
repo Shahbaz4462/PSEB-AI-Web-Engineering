@@ -135,6 +135,7 @@ Object-oriented programming practice (class, object, inheritance, polymorphism):
 |---|---|
 | `html-practice/quotations.html` | HTML quotations (blockquote, q, abbr, address, cite, bdo) |
 | `html-practice/login.html` | Login page with form, validation and CSS styling |
+| `html-practice/student-registration-form.html` | Student registration form (personal details, hobbies, qualification table, courses) |
 
 ## Blogs (`blogs/` folder)
 
