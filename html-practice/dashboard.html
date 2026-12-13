@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard</title>
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f6f8;
+      margin: 0;
+    }
+    header {
+      background-color: #1b5e20;
+      color: #ffffff;
+      padding: 16px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 22px;
+    }
+    header a {
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 14px;
+    }
+    main {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 0 16px;
+    }
+    .welcome {
+      background-color: #ffffff;
+      padding: 22px;
+      border-radius: 10px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+      margin-bottom: 22px;
+    }
+    .welcome h2 {
+      margin: 0 0 8px 0;
+      color: #1b5e20;
+    }
+    .welcome p {
+      margin: 0;
+      color: #555555;
+    }
+    .cards {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .card {
+      flex: 1 1 200px;
+      background-color: #ffffff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+      text-align: center;
+    }
+    .card h3 {
+      margin: 0 0 8px 0;
+      color: #2e7d32;
+      font-size: 30px;
+    }
+    .card p {
+      margin: 0;
+      color: #555555;
+      font-size: 14px;
+    }
+    .links {
+      margin-top: 22px;
+      background-color: #ffffff;
+      padding: 22px;
+      border-radius: 10px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+    }
+    .links h2 {
+      margin-top: 0;
+      color: #1b5e20;
+      font-size: 18px;
+    }
+    .links ul {
+      margin: 0;
+      padding-left: 18px;
+      line-height: 1.9;
+    }
+    .links a {
+      color: #2e7d32;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>My Dashboard</h1>
+    <a href="login.html">Logout</a>
+  </header>
+
+  <main>
+    <section class="welcome">
+      <h2>Welcome back!</h2>
+      <p>This is my practice dashboard page, made with plain HTML and CSS.</p>
+    </section>
+
+    <section class="cards">
+      <div class="card">
+        <h3>19</h3>
+        <p>HTML Exercises Done</p>
+      </div>
+      <div class="card">
+        <h3>4</h3>
+        <p>Blog Pages Written</p>
+      </div>
+      <div class="card">
+        <h3>10</h3>
+        <p>OOP Questions Solved</p>
+      </div>
+    </section>
+
+    <section class="links">
+      <h2>Quick Links</h2>
+      <ul>
+        <li><a href="index.html">HTML Practice Home</a></li>
+        <li><a href="student-registration-form.html">Student Registration Form</a></li>
+        <li><a href="city.html">City Guide Page</a></li>
+        <li><a href="gallery.html">Image Gallery</a></li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
