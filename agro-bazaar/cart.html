@@ -1,0 +1,34 @@
+<!-- Muhammad Shahbaz | IUB SE 4M | PSEB AI Web Engineering -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cart — AgroBazaar</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="index.html">🌱 AgroBazaar</a>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="cart.html" class="active">Cart <span id="cart-count">0</span></a>
+    <a href="checkout.html">Checkout</a>
+  </nav>
+</header>
+
+<section class="wrap">
+  <h2>Your cart</h2>
+  <div id="cart-items"></div>
+  <p class="total" id="cart-total"></p>
+  <a class="btn" href="checkout.html">Go to checkout</a>
+  <a class="btn ghost" href="products.html">Continue shopping</a>
+</section>
+
+<footer><p>AgroBazaar — a student project by Muhammad Shahbaz, IUB Bahawalpur.</p></footer>
+<script src="products.js"></script>
+<script src="shop.js"></script>
+<script>renderCart();</script>
+</body>
+</html>

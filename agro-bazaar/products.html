@@ -1,0 +1,43 @@
+<!-- Muhammad Shahbaz | IUB SE 4M | PSEB AI Web Engineering -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Products — AgroBazaar</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="index.html">🌱 AgroBazaar</a>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="products.html" class="active">Products</a>
+    <a href="cart.html">Cart <span id="cart-count">0</span></a>
+    <a href="checkout.html">Checkout</a>
+  </nav>
+</header>
+
+<section class="wrap">
+  <h2>All products</h2>
+  <div class="filters">
+    <button onclick="filterCat('all')">All</button>
+    <button onclick="filterCat('Seeds')">Seeds</button>
+    <button onclick="filterCat('Fertiliser')">Fertiliser</button>
+    <button onclick="filterCat('Tools')">Tools</button>
+  </div>
+  <div class="grid" id="list"></div>
+</section>
+
+<footer><p>AgroBazaar — a student project by Muhammad Shahbaz, IUB Bahawalpur.</p></footer>
+<script src="products.js"></script>
+<script src="shop.js"></script>
+<script>
+function filterCat(cat) {
+  const items = cat === 'all' ? PRODUCTS : PRODUCTS.filter(p => p.category === cat);
+  renderProducts(document.getElementById('list'), items);
+}
+filterCat('all');
+</script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!-- Muhammad Shahbaz | IUB SE 4M | PSEB AI Web Engineering -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Checkout — AgroBazaar</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="index.html">🌱 AgroBazaar</a>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="cart.html">Cart <span id="cart-count">0</span></a>
+    <a href="checkout.html" class="active">Checkout</a>
+  </nav>
+</header>
+
+<section class="wrap narrow">
+  <h2>Checkout</h2>
+  <p class="total" id="checkout-total"></p>
+  <form id="order-form">
+    <label>Full name <input required name="name" placeholder="e.g. Muhammad Shahbaz"></label>
+    <label>Mobile number <input required name="phone" pattern="[0-9+ -]{10,15}" placeholder="03xx-xxxxxxx"></label>
+    <label>Village / City <input required name="city" placeholder="Bahawalpur"></label>
+    <label>Delivery address <textarea required name="address" rows="3"></textarea></label>
+    <label>Payment
+      <select name="payment">
+        <option>Cash on delivery</option>
+        <option>JazzCash</option>
+        <option>EasyPaisa</option>
+      </select>
+    </label>
+    <button class="btn" type="submit">Place order</button>
+  </form>
+  <p id="order-msg" class="msg"></p>
+</section>
+
+<footer><p>AgroBazaar — a student project by Muhammad Shahbaz, IUB Bahawalpur.</p></footer>
+<script src="products.js"></script>
+<script src="shop.js"></script>
+<script>
+document.getElementById('checkout-total').textContent = 'Order total: Rs ' + cartTotal().toLocaleString();
+document.getElementById('order-form').addEventListener('submit', function (e) {
+  e.preventDefault();
+  if (cartTotal() === 0) {
+    document.getElementById('order-msg').textContent = 'Your cart is empty. Add a product first.';
+    return;
+  }
+  localStorage.removeItem('agrobazaar-cart');
+  updateCartCount();
+  document.getElementById('order-msg').textContent =
+    'Shukriya! Your order has been placed. We will call you to confirm delivery.';
+  this.reset();
+});
+</script>
+</body>
+</html>

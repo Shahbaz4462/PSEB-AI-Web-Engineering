@@ -1,0 +1,43 @@
+<!-- Muhammad Shahbaz | IUB SE 4M | PSEB AI Web Engineering -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AgroBazaar — Seeds & Farm Supplies</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="index.html">🌱 AgroBazaar</a>
+  <nav>
+    <a href="index.html" class="active">Home</a>
+    <a href="products.html">Products</a>
+    <a href="cart.html">Cart <span id="cart-count">0</span></a>
+    <a href="checkout.html">Checkout</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Good seed, good harvest.</h1>
+  <p>Certified seeds, fertiliser and farm tools delivered to your village — order online, pay on delivery.</p>
+  <a class="btn" href="products.html">Shop products</a>
+</section>
+
+<section class="wrap">
+  <h2>Featured products</h2>
+  <div class="grid" id="featured"></div>
+</section>
+
+<section class="wrap features">
+  <div><h3>🚜 Village delivery</h3><p>Delivery in Bahawalpur district within 2 days.</p></div>
+  <div><h3>✅ Certified seed</h3><p>Germination-tested seed lots with batch numbers.</p></div>
+  <div><h3>💵 Cash on delivery</h3><p>Pay when your order reaches your door.</p></div>
+</section>
+
+<footer><p>AgroBazaar — a student project by Muhammad Shahbaz, IUB Bahawalpur.</p></footer>
+<script src="products.js"></script>
+<script src="shop.js"></script>
+<script>renderProducts(document.getElementById('featured'), PRODUCTS.slice(0, 4));</script>
+</body>
+</html>
