@@ -1,0 +1,46 @@
+<!-- Muhammad Shahbaz | IUB SE 4M | PSEB AI Web Engineering -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reserve — Desi Dastarkhwan</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="index.html">🍽️ Desi Dastarkhwan</a>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="reserve.html" class="active">Reserve a table</a>
+  </nav>
+</header>
+
+<section class="wrap narrow">
+  <h2>Reserve a table</h2>
+  <form id="reserve-form">
+    <label>Your name <input required name="name"></label>
+    <label>Mobile number <input required name="phone" pattern="[0-9+ -]{10,15}" placeholder="03xx-xxxxxxx"></label>
+    <label>Date <input required type="date" name="date"></label>
+    <label>Time <input required type="time" name="time"></label>
+    <label>Guests
+      <select name="guests"><option>2</option><option>4</option><option>6</option><option>8+</option></select>
+    </label>
+    <button class="btn" type="submit">Book table</button>
+  </form>
+  <p id="msg" class="msg"></p>
+</section>
+
+<footer><p>Desi Dastarkhwan — a student project by Muhammad Shahbaz, IUB Bahawalpur.</p></footer>
+<script>
+document.getElementById('reserve-form').addEventListener('submit', function (e) {
+  e.preventDefault();
+  const name = this.name.value;
+  document.getElementById('msg').textContent =
+    'Shukriya ' + name + '! Your table request is received. We will call to confirm.';
+  this.reset();
+});
+</script>
+</body>
+</html>
