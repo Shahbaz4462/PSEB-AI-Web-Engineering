@@ -1,0 +1,87 @@
+<!-- Muhammad Shahbaz | IUB SE 4M | PSEB AI Web Engineering -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admission Form — PSEB AI Web Engineering</title>
+<style>
+  * { box-sizing: border-box; font-family: Arial, sans-serif; }
+  body { background: #eef2f7; margin: 0; padding: 30px 16px; }
+  .card { max-width: 640px; margin: 0 auto; background: #fff; border-radius: 14px;
+    padding: 32px; box-shadow: 0 4px 16px rgba(0,0,0,.1); }
+  h1 { text-align: center; color: #1d4ed8; margin-bottom: 4px; }
+  .sub { text-align: center; color: #64748b; margin-bottom: 24px; }
+  fieldset { border: 1px solid #cbd5e1; border-radius: 10px; margin-bottom: 20px; }
+  legend { font-weight: bold; color: #1d4ed8; padding: 0 8px; }
+  label { display: block; margin: 12px 0; font-weight: bold; }
+  input, select, textarea { width: 100%; padding: 10px; margin-top: 6px;
+    border: 1px solid #cbd5e1; border-radius: 8px; font-weight: normal; }
+  .inline label { display: inline-block; margin-right: 18px; font-weight: normal; }
+  .inline input { width: auto; }
+  button { width: 100%; background: #1d4ed8; color: #fff; border: 0;
+    padding: 13px; border-radius: 8px; font-size: 16px; cursor: pointer; }
+  #msg { color: #15803d; font-weight: bold; text-align: center; margin-top: 16px; }
+</style>
+</head>
+<body>
+<div class="card">
+  <h1>Admission Form</h1>
+  <p class="sub">PSEB AI Web Engineering — Session 2026</p>
+  <form id="admission-form">
+    <fieldset>
+      <legend>Personal details</legend>
+      <label>Full name <input required name="name" placeholder="Your full name"></label>
+      <label>Father's name <input required name="father"></label>
+      <label>Date of birth <input required type="date" name="dob"></label>
+      <div class="inline">
+        <label><input type="radio" name="gender" value="Male" required> Male</label>
+        <label><input type="radio" name="gender" value="Female"> Female</label>
+      </div>
+      <label>Mobile number <input required name="phone" pattern="[0-9+ -]{10,15}" placeholder="03xx-xxxxxxx"></label>
+      <label>Email <input required type="email" name="email" placeholder="you@example.com"></label>
+      <label>Address <textarea required name="address" rows="2"></textarea></label>
+    </fieldset>
+    <fieldset>
+      <legend>Education</legend>
+      <label>Last qualification
+        <select name="qualification">
+          <option>Intermediate</option>
+          <option>BS (in progress)</option>
+          <option>BS (completed)</option>
+          <option>MS</option>
+        </select>
+      </label>
+      <label>Institute <input required name="institute" placeholder="e.g. The Islamia University of Bahawalpur"></label>
+      <label>Percentage / CGPA <input required name="marks" placeholder="e.g. 3.5 CGPA"></label>
+    </fieldset>
+    <fieldset>
+      <legend>Course choice</legend>
+      <label>Select course
+        <select name="course">
+          <option>AI Web Engineering</option>
+          <option>Python Programming</option>
+          <option>Web Development</option>
+          <option>Data Science Basics</option>
+        </select>
+      </label>
+      <div class="inline">
+        <label><input type="radio" name="mode" value="Online" required> Online</label>
+        <label><input type="radio" name="mode" value="On campus"> On campus</label>
+      </div>
+      <label>Why do you want to join? <textarea name="reason" rows="3"></textarea></label>
+    </fieldset>
+    <button type="submit">Submit admission form</button>
+  </form>
+  <p id="msg"></p>
+</div>
+<script>
+document.getElementById('admission-form').addEventListener('submit', function (e) {
+  e.preventDefault();
+  document.getElementById('msg').textContent =
+    'Shukriya ' + this.name.value + '! Your admission form has been submitted.';
+  this.reset();
+});
+</script>
+</body>
+</html>
