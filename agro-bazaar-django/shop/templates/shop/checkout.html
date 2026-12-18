@@ -1,0 +1,17 @@
+{% extends "shop/base.html" %}
+{% block title %}Checkout — AgroBazaar{% endblock %}
+{% block content %}
+<section class="wrap" style="max-width:560px">
+  <h2>Checkout</h2>
+  <p class="total">Order total: Rs {{ total }}</p>
+  <form method="post">
+    {% csrf_token %}
+    <label>Full name <input required name="name"></label>
+    <label>Mobile number <input required name="phone"></label>
+    <label>Village / City <input required name="city"></label>
+    <label>Delivery address <textarea required name="address" rows="3"></textarea></label>
+    <button class="btn" type="submit">Place order</button>
+  </form>
+  {% if message %}<p class="msg">{{ message }}</p>{% endif %}
+</section>
+{% endblock %}

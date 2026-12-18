@@ -1,0 +1,19 @@
+{% extends "shop/base.html" %}
+{% block title %}AgroBazaar — Seeds & Farm Supplies{% endblock %}
+{% block content %}
+<section class="wrap">
+  <h1>Good seed, good harvest.</h1>
+  <p>Certified seeds, fertiliser and farm tools delivered to your village.</p>
+  <h2 style="margin-top:30px">Featured products</h2>
+  <div class="grid">
+    {% for p in products %}
+    <article class="card">
+      <div class="thumb">{{ p.emoji }}</div>
+      <h3>{{ p.name }}</h3><p>{{ p.desc }}</p>
+      <p class="price">Rs {{ p.price }}</p>
+      <a class="btn" href="{% url 'add_to_cart' p.id %}">Add to cart</a>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}

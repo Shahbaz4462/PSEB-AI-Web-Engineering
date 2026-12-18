@@ -1,0 +1,23 @@
+{% extends "shop/base.html" %}
+{% block title %}Products — AgroBazaar{% endblock %}
+{% block content %}
+<section class="wrap">
+  <h2>All products</h2>
+  <p style="margin-top:14px">
+    <a class="btn" href="{% url 'products' %}">All</a>
+    <a class="btn" href="{% url 'products' %}?category=Seeds">Seeds</a>
+    <a class="btn" href="{% url 'products' %}?category=Fertiliser">Fertiliser</a>
+    <a class="btn" href="{% url 'products' %}?category=Tools">Tools</a>
+  </p>
+  <div class="grid">
+    {% for p in products %}
+    <article class="card">
+      <div class="thumb">{{ p.emoji }}</div>
+      <h3>{{ p.name }}</h3><p>{{ p.desc }}</p>
+      <p class="price">Rs {{ p.price }}</p>
+      <a class="btn" href="{% url 'add_to_cart' p.id %}">Add to cart</a>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}
