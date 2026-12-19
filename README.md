@@ -161,9 +161,13 @@ python student_report_card/report_card.py
 My own seeds & farm supplies shop — home, products (with category filter),
 cart (localStorage) and checkout pages in HTML, CSS and JavaScript.
 
+**Live site:** [https://pseb-ai-web-engineering-agro-bazaar.vercel.app/](https://pseb-ai-web-engineering-agro-bazaar.vercel.app/)
+
 ## Desi Dastarkhwan restaurant site (`desi-dastarkhwan/` folder)
 
 Restaurant website — home, menu and table reservation pages.
+
+**Live site:** [https://pseb-ai-web-engineering-desi-dastar.vercel.app/](https://pseb-ai-web-engineering-desi-dastar.vercel.app/)
 
 ## AgroBazaar Django version (`agro-bazaar-django/` folder)
 
